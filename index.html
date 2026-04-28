@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Un año de alegrías 💖</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<!-- 🌹 FONDO ANIMADO (rosas opcional CSS) -->
+<div class="roses"></div>
+
+<!-- 🎵 MÚSICA -->
+<audio autoplay loop>
+    <source src="musica.mp3" type="audio/mp3">
+</audio>
+
+<!-- 💖 HEADER -->
+<header>
+    <h1>💖 Un año de alegrías</h1>
+    <h2>Levi & Mi Preciosa</h2>
+    <p class="subtitle">Un amor convertido en datos, recuerdos y eternidad 🌹</p>
+</header>
+
+<!-- 🔎 BUSCADOR -->
+<section class="search-section">
+    <h3>🔎 Buscar en el chat</h3>
+
+    <input 
+        id="searchInput" 
+        type="text" 
+        placeholder="Escribe una palabra (ej: amor, te amo, vida...)"
+    >
+
+    <button onclick="searchTerm()">Buscar 💖</button>
+
+    <div id="termBox" class="result-box">
+        💡 Escribe una palabra para analizar el chat
+    </div>
+</section>
+
+<!-- 📊 DASHBOARD -->
+<section class="grid">
+
+    <div class="card">
+        <h3>💌 Amor en la conversación</h3>
+        <canvas id="loveChart"></canvas>
+    </div>
+
+    <div class="card">
+        <h3>👥 Actividad por usuario</h3>
+        <canvas id="userChart"></canvas>
+    </div>
+
+    <div class="card">
+        <h3>🔥 Palabra dominante</h3>
+        <p id="dominant"></p>
+    </div>
+
+    <div class="card">
+        <h3>📅 Día más activo</h3>
+        <p id="activeDay"></p>
+    </div>
+
+</section>
+
+<!-- 💖 PALABRAS FAVORITAS -->
+<section class="card full">
+    <h3>💖 Palabras favoritas por usuario</h3>
+    <div id="cascade"></div>
+</section>
+
+<!-- 🏆 RANKING -->
+<section class="card full">
+    <h3>🏆 Ranking de actividad</h3>
+    <ul id="ranking"></ul>
+</section>
+
+<!-- 💌 MENSAJES EMOCIONALES -->
+<section class="card full" id="emotional">
+    <h3>💌 Mensajes emocionales</h3>
+</section>
+
+<!-- 🌹 GALERÍA -->
+<section class="carousel">
+    <h2>🌹 Recuerdos</h2>
+
+    <div class="images">
+        <img src="fotos/1.jpg">
+        <img src="fotos/2.jpg">
+        <img src="fotos/3.jpg">
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>Hecho con amor infinito 💖</p>
+</footer>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
